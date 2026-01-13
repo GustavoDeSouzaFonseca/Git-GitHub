@@ -16,5 +16,5 @@ GIT DIFF
 {
   'git diff - When you add something and couldn't add. Will get the all modify that the last commit at the last modify'
   'git diff {hash}..{hash} - You'll see all modify that the init the commit at the last modify the last commit'
-}
+this iws extra }
   
